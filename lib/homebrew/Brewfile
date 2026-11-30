@@ -6,7 +6,7 @@ brew "git"
 brew "libyaml"
 brew "node@24"
 brew "postgresql@15", restart_service: true
-brew "python@3.12"
+brew "python@3.15"
 brew "uv"
 brew "yarn"
 
