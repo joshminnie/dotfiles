@@ -55,7 +55,8 @@ cask "zoom"
 if ENV["HOMEBREW_COMPANY"] == "HOME"
   cask "discord"
   cask "fantastical"
-  cask "spotify"
+  cask "signal"
+  cask "spotify", args: { require_sha: false }
 end
 
 if ENV["HOMEBREW_COMPANY"] == "DELUXE"
