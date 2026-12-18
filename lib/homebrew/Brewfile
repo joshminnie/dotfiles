@@ -40,7 +40,6 @@ mas "Things", id: 904280696
 
 cask_args appdir: "/Applications", require_sha: true
 cask "1password"
-cask "alfred"
 cask "bartender"
 cask "bruno"
 cask "cleanmymac"
