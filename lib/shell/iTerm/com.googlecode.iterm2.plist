@@ -1908,6 +1908,27 @@
 			</dict>
 			<key>Sync Title</key>
 			<false/>
+			<key>Tab Content Layout</key>
+			<array>
+				<dict>
+					<key>id</key>
+					<string>builtin.title</string>
+					<key>size</key>
+					<string>regular</string>
+				</dict>
+				<dict>
+					<key>id</key>
+					<string>builtin.directory</string>
+					<key>size</key>
+					<string>small</string>
+				</dict>
+				<dict>
+					<key>id</key>
+					<string>builtin.job</string>
+					<key>size</key>
+					<string>small</string>
+				</dict>
+			</array>
 			<key>Tags</key>
 			<array>
 				<string>dark</string>
